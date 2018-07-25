@@ -8,3 +8,19 @@ gluex_root_analysis: halld_recon
 hdgeant4: halld_recon
 gluex_mcwrapper: none
 halld_sim: halld_recon
+%prereqs = (root => [],
+            clhep => [],
+            jana => ['evio', 'ccdb', 'xerces-c', 'root'],
+            'sim-recon' => ['evio', 'cernlib', 'xerces-c', 'root', 'jana', 'hdds', 'ccdb', 'rcdb', 'sqlitecpp'],
+            hdds => ['xerces-c', 'root'],
+            cernlib => [],
+            'xerces-c' => [],
+            geant4 => [],
+            ccdb => [],
+            hdgeant4 => ['geant4', 'sim-recon', 'jana', 'ccdb'],
+            gluex_root_analysis => ['sim-recon', 'root'],
+            amptools => ['root']);
+# add a prerequisite for sqlitecpp only if SQLITE_HOME is defined
+if (defined $ENV{SQLITE_HOME}) {
+    $prereqs{sqlitecpp} = ['sqlite'];
+}
