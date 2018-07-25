@@ -4,14 +4,11 @@ A system for building and managing GlueX software is described. The goal is to i
 
 Package dependencies
 
-gluex_root_analysis: halld_recon
-hdgeant4: halld_recon
-gluex_mcwrapper: none
-halld_sim: halld_recon
-%prereqs = (root => [],
-            clhep => [],
-            jana => ['evio', 'ccdb', 'xerces-c', 'root'],
-            'sim-recon' => ['evio', 'cernlib', 'xerces-c', 'root', 'jana', 'hdds', 'ccdb', 'rcdb', 'sqlitecpp'],
+root => none
+clhep => none
+jana => evio, ccdb, xerces-c, root
+sim-recon => evio, cernlib, xerces-c, root, jana, hdds, ccdb, rcdb, sqlitecpp
+
             hdds => ['xerces-c', 'root'],
             cernlib => [],
             'xerces-c' => [],
