@@ -4,8 +4,11 @@ A system for building and managing GlueX software is described. The goal is to i
 
 Package dependencies
 
-root => none
-clhep => none
+| Package | Depends on |
+|---------|------------|
+| root | none |
+| clhep | none |
+
 jana => evio, ccdb, xerces-c, root
 sim-recon => evio, cernlib, xerces-c, root, jana, hdds, ccdb, rcdb, sqlitecpp
 
