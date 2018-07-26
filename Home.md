@@ -8,19 +8,14 @@ Package dependencies
 |---------|------------|
 | root | none |
 | clhep | none |
-
-jana => evio, ccdb, xerces-c, root
-sim-recon => evio, cernlib, xerces-c, root, jana, hdds, ccdb, rcdb, sqlitecpp
-
-            hdds => ['xerces-c', 'root'],
-            cernlib => [],
-            'xerces-c' => [],
-            geant4 => [],
-            ccdb => [],
-            hdgeant4 => ['geant4', 'sim-recon', 'jana', 'ccdb'],
-            gluex_root_analysis => ['sim-recon', 'root'],
-            amptools => ['root']);
-# add a prerequisite for sqlitecpp only if SQLITE_HOME is defined
-if (defined $ENV{SQLITE_HOME}) {
-    $prereqs{sqlitecpp} = ['sqlite'];
-}
+| jana | evio, ccdb, xerces-c, root |
+| sim-recon | evio, cernlib, xerces-c, root, jana, hdds, ccdb, rcdb, sqlitecpp |
+| hdds | xerces-c, root |
+| cernlib | none |
+| xerces-c | none |
+| geant4 | none |
+| ccdb | none |
+| hdgeant4 | geant4, sim-recon, jana, ccdb |
+| gluex_root_analysis | sim-recon, root |
+| amptools | root |
+| sqlitecpp | sqlite (if local sqlite build is used) |
