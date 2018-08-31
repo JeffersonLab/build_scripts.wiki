@@ -1,9 +1,11 @@
-These scripts provide two "commands" (aliases for tcsh, functions for bash) that facilitate setting up and tearing down the GlueX software environment at JLab. They serve to "bootstrap" environment setting.
+These scripts provide two "commands" (aliases for tcsh, functions for bash) that facilitate setting up and tearing down the GlueX software environment at JLab.
 ```
 gxenv
 gxclean
 ```
-They also provide an environment variable, `DIST`, that points to the directory containing all of the official version set files (the `version_*.xml` files).
+By defining these commands, the scripts "boot-up" environment setting.
+
+The scripts also provide an environment variable, `DIST`, that points to the directory containing all of the official version set files (the `version_*.xml` files).
 
 ## How to Access the Commands
 
