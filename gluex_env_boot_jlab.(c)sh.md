@@ -7,17 +7,17 @@ They also provide an environment variable, `DIST`, that points to the directory 
 
 ## How to Access the Commands
 
-For tcsh, include the following line in your .cshrc or your .login or your .tcshrc:
+For tcsh, include the following line in your `.cshrc`, `.login`, or `.tcshrc`:
 ```
 source /group/halld/Software/build_scripts/gluex_env_boot_jlab.csh
 ```
-For bash, include the following line in your .bashrc or .profile:
+For bash, include the following line in your `.bashrc` or `.profile`:
 ```
 source /group/halld/Software/build_scripts/gluex_env_boot_jlab.sh
 ```
 ## How to Use the Commands
 
-Usage is the same for tcsh and for bash.
+Usage is the same for both tcsh and bash.
 
 ### To Set-Up the Environment
 
@@ -42,6 +42,6 @@ gxclean
 This is not guaranteed to completely clean all gluexy things in all circumstances, but should work well when using `gxenv` to do the set-up.
 
 ## Why Implement Things This Way?
-...or why not just to the set-up in the shell set-up file?
+...or why not just do the set-up in the `.*rc` file?
 
-The underlying set-up command, `gluex_env_jlab.(c)sh`, has become a bit heavy. You may not want to have it executed everytime you start a new sub-shell. Also having the version set hard-wired in your initial environment can be confusing if you change version sets depending on what you are working on. For these reasons, putting the set-up in the global shell set-up is not recommended. These scripts are very light-weight and facilitate easy switching from one version set to another. 
+The underlying set-up command, `gluex_env_jlab.(c)sh`, has become a bit heavy. You may not want to have it executed everytime you start a new sub-shell. Also having the version set hard-wired in your initial environment can be confusing if you change version sets depending on what you are working on. For these reasons, putting the set-up in the global shell set-up is not recommended. Sourcing these scripts is very fast and once sourced, it is easy to switch from one version set to another, even from the command line.
