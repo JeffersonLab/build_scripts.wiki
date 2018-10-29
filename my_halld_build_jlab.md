@@ -1,4 +1,4 @@
-Script location at JLab: ```/group/halld/Sofware/build_scripts/my_halld_build_jlab```
+Script location at JLab: ```/group/halld/Software/build_scripts/my_halld_build_jlab```
 
 Usage message:
 ```
