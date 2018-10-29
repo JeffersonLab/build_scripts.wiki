@@ -1,3 +1,5 @@
+Script location at JLab: ```/group/halld/Sofware/build_scripts/my_halld_build_jlab```
+
 Usage message:
 ```
 my_halld_build_jlab [-h] [-x filename] [-n nthreads] [package_1] [package_2] ...
