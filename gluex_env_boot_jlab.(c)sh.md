@@ -1,13 +1,16 @@
-These scripts provide two "commands" (aliases for tcsh, functions for bash) that facilitate setting up and tearing down the GlueX software environment at JLab.
+[gluex_env_boot_jlab.csh](../../blob/master/gluex_env_boot_jlab.csh) and [gluex_env_boot_jlab.sh](../../blob/master/gluex_env_boot_jlab.sh) are short scripts that provide two "commands" (aliases for tcsh, functions for bash) that facilitate setting up and tearing down the GlueX software environment at JLab. The commands are:
 ```
 gxenv
+```
+and
+```
 gxclean
 ```
 By defining these commands, the scripts "boot-up" environment setting.
 
 The scripts also provide an environment variable, `DIST`, that points to the directory containing all of the official version set files (the `version_*.xml` files).
 
-## How to Access the Commands
+## How to use the scripts to define the commands
 
 For tcsh, include the following line in your `.cshrc`, `.login`, or `.tcshrc`:
 ```
@@ -17,7 +20,7 @@ For bash, include the following line in your `.bashrc` or `.profile`:
 ```
 source /group/halld/Software/build_scripts/gluex_env_boot_jlab.sh
 ```
-## How to Use the Commands
+## How to use the commands
 
 Usage is the same for both tcsh and bash.
 
