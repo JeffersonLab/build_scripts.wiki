@@ -1,4 +1,4 @@
-[gluex_env_boot_jlab.csh](../../blob/master/gluex_env_boot_jlab.csh) and [gluex_env_boot_jlab.sh](../../blob/master/gluex_env_boot_jlab.sh) are short scripts that provide two "commands" (aliases for tcsh, functions for bash) that facilitate setting up and tearing down the GlueX software environment at JLab. The commands are:
+[gluex_env_boot_jlab.csh](../blob/master/gluex_env_boot_jlab.csh) and [gluex_env_boot_jlab.sh](../blob/master/gluex_env_boot_jlab.sh) are short scripts that provide two "commands" (aliases for tcsh, functions for bash) that facilitate setting up and tearing down the GlueX software environment at JLab. The commands are:
 ```
 gxenv
 ```
