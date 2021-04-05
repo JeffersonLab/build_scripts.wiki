@@ -1,5 +1,0 @@
-* [[Home|Home]]
-* [[Utility Scripts]]
-  * [[gluex_env_boot_jlab.(c)sh]]
-  * [[my_halld_build_jlab]]
-  * [[my_halld_update.py]]
